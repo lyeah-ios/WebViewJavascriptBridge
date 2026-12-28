@@ -5,7 +5,7 @@ WebViewJavascriptBridge
 
 An iOS/macOS bridge for sending messages between Obj-C and JavaScript in WKWebViews.
 
-Version 8.0.0 targets iOS 15.0 and macOS 12.0 or later.
+Version 8.1.0 targets iOS 15.0 and macOS 12.0 or later.
 
 Migration Guide
 ---------------
@@ -52,12 +52,12 @@ pod 'WebViewJavascriptBridge', '~> 8.0'
 In Xcode, select File > Add Package Dependencies... and enter `https://github.com/lyeah-ios/WebViewJavascriptBridge`, or add the following to your `Package.swift` dependencies:
 
 ```swift
-.package(url: "https://github.com/lyeah-ios/WebViewJavascriptBridge", from: "8.0.0")
+.package(url: "https://github.com/lyeah-ios/WebViewJavascriptBridge", from: "8.1.0")
 ```
 
 Choose the `WebViewJavascriptBridge` library product and add it to your target. Import with `#import <WebViewJavascriptBridge/WebViewJavascriptBridge.h>` (Objective-C) or `import WebViewJavascriptBridge` (Swift).
 
-> Note: external consumers resolve versions from git tags, so the package is usable via SPM once a release tag (e.g. `v8.0.0`) is pushed.
+> Note: as of 8.1.0, release tags are plain semantic versions (e.g. `8.1.0`, no leading `v`); resolving bare tags requires Swift 5.5+/Xcode 13+. Earlier releases used `v`-prefixed tags (e.g. `v8.0.0`) and still resolve normally.
 
 ### Manual installation
 
