@@ -47,6 +47,18 @@ Add this to your [podfile](https://guides.cocoapods.org/using/getting-started.ht
 pod 'WebViewJavascriptBridge', '~> 8.0'
 ```
 
+### Installation with Swift Package Manager
+
+In Xcode, select File > Add Package Dependencies... and enter `https://github.com/lyeah-ios/WebViewJavascriptBridge`, or add the following to your `Package.swift` dependencies:
+
+```swift
+.package(url: "https://github.com/lyeah-ios/WebViewJavascriptBridge", from: "8.0.0")
+```
+
+Choose the `WebViewJavascriptBridge` library product and add it to your target. Import with `#import <WebViewJavascriptBridge/WebViewJavascriptBridge.h>` (Objective-C) or `import WebViewJavascriptBridge` (Swift).
+
+> Note: external consumers resolve versions from git tags, so the package is usable via SPM once a release tag (e.g. `v8.0.0`) is pushed.
+
 ### Manual installation
 
 Drag the `WebViewJavascriptBridge` folder into your project.

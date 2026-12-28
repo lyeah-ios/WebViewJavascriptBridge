@@ -10,6 +10,9 @@
 *.xcworkspace/
 xcuserdata/
 
+# Swift Package Manager
+.build/
+
 .h*/
 .u*/
 /AGENTS.md
